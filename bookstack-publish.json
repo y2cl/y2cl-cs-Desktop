@@ -1,0 +1,14 @@
+{
+  "app": "y2cl-cs Desktop",
+  "shelf": "Apps",
+  "book": "y2cl-cs Desktop",
+  "chapters": [
+    {"name": "How to use", "files": ["README.md", "DOCS/GUIDES/*.md"]},
+    {"name": "Plans", "files": ["DOCS/PLANS/*.md"]},
+    {"name": "Changelog", "files": ["CHANGELOG.md", "DOCS/CHANGELOG/*.md"]},
+    {"name": "Decisions (MEMORY)", "file": "MEMORY.md", "split": "## ", "group": "month"},
+    {"name": "Decisions archive (MEMORY)", "files": ["memory/*.md"]},
+    {"name": "Errors", "file": "ERRORS.md", "split": "## ", "group": "month"},
+    {"name": "Mistakes", "file": "MISTAKES.md", "split": "## ", "group": "month"}
+  ]
+}
